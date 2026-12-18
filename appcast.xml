@@ -3,18 +3,43 @@
     <channel>
         <title>Apogee</title>
         <item>
-            <title>1.4.2</title>
-            <pubDate>Fri, 16 Oct 2026 08:53:49 +0900</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <title>2.0</title>
+            <pubDate>Fri, 18 Dec 2026 10:37:40 +0900</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<ul>
-  <li><b>占用内存更少</b>：同一个应用图标不再存两份，更新过的应用的旧图标会及时清掉；毛玻璃背景的模糊图只占原来的一小部分。</li>
-  <li>刚启动时载入图标更平稳，不再一下子占满处理器。</li>
+            <description><![CDATA[<p><b>搬家</b></p>
+<ul>
+  <li><b>把原来的排列搬回来</b>：如果这台 Mac 是从更早的系统升级上来的，升级 macOS 26 之前排好的分页和文件夹其实还留着。设置 › 布局里点一下就能导入，原来的页和文件夹原样回来，那之后新装的应用接在最后。不满意可以撤销。</li>
+  <li><b>布局可以导出、导入</b>：设置 › 布局里把分页和文件夹存成一个文件，留作备份，或者带到另一台 Mac 上导入。另一台 Mac 上没有的应用会跳过；导入之后同样可以撤销。</li>
+</ul>
+<p><b>应用管理</b></p>
+<ul>
+  <li><b>新装的应用带个小蓝点</b>：装好新应用后，名字前会有一个蓝点，从 Apogee 里打开一次就消失。</li>
+  <li><b>直接卸载应用</b>：右键应用 › 移到废纸篓，确认后即可，删完当场可以撤销，空出来的位置自动补上。系统自带的应用没有这一项；正在运行的会请你先退出；需要管理员密码的（比如 App Store 下载的）会带你到访达里删。</li>
+  <li><b>链接和快捷指令</b>：在 Spotlight、终端或任何能打开链接的工具（如 Raycast、BetterTouchTool）里打开 <code>apogee://toggle</code>（还有 <code>show</code>、<code>hide</code>、<code>settings</code>）就能呼出或收起；「快捷指令」和 Spotlight 里直接就有「显示 Apogee」「切换 Apogee」「打开 Apogee 设置」。</li>
+</ul>
+<p><b>翻页</b></p>
+<ul>
+  <li><b>翻页更顺</b>：用立方体、翻牌这类立体特效翻页时，以前会一卡一卡地掉帧，现在流畅了。</li>
+  <li><b>松手更跟手</b>：拖动或双指横扫后松手，页面接着手指的速度滑到位，不会先顿一下。翻页途中可以马上再翻，也可以伸手接住，页面从当前位置接着走，不会跳。</li>
+  <li><b>翻页特效的观感调整</b>：立方体转向背面的一侧会暗下来，更有立体感，转到背后的那一页不再在屏幕边上留一片残影，收尾干净；翻牌中间几乎空屏的那一瞬缩短了，转开的一面随角度变暗；景深的旧页冲向眼前淡出，新页从远处浮现，两页不再叠在一起；旋涡的旧页卷进中心，新页从外圈同向旋进来。</li>
+  <li>每种特效有自己的节奏：平移干脆，立体的几种稍慢一点，看得清形体，停下时不晃。</li>
+  <li>在第一页、最后一页继续往外拉时，只是带阻尼地平移，不再触发立体特效。</li>
+</ul>
+<p><b>其他</b></p>
+<ul>
+  <li><b>发送反馈</b>：设置 › 通用里新增「发送反馈…」，打开 Apogee 在 GitHub 上的反馈页（发帖需要 GitHub 账号）。旁边的「拷贝诊断信息」把版本、机型、显示器和各项设置放进剪贴板，方便贴进反馈里；里面没有应用名、文件路径和用户名。</li>
+  <li><b>跟随「降低透明度」</b>：在系统设置 › 无障碍 › 显示里打开「降低透明度」后，毛玻璃背景、文件夹和设置面板都改用不透明的深色底，文字更清楚。你选的背景样式不会被改，关掉开关就恢复原样。</li>
+</ul>
+<p><b>修复</b></p>
+<ul>
+  <li>在别的应用的全屏空间里：右键菜单和设置里的下拉菜单能正常打开，不再看不见、卡住；「在访达中显示」会切到访达并选中应用；点 Dock 里的 Apogee，它就在当前空间出现，不再跳回桌面。</li>
+  <li>自动更新组件升级到 Sparkle 2.10.1。</li>
 </ul>
 <p>需要 macOS 26 或更新版本。</p>
 ]]></description>
-            <enclosure url="https://github.com/xkeon/Apogee/releases/download/v1.4.2/Apogee.dmg" length="3136334" type="application/octet-stream" sparkle:edSignature="0OwSBX3S1KiEgid5DThWbbgXDejqQszawiTESAa5bAnmaypYMxAK6ve7O3bZq4Rvh/a7Vz/8VyA4BB1QKVU5Bg=="/>
+            <enclosure url="https://github.com/xkeon/Apogee/releases/download/v2.0/Apogee.dmg" length="3299690" type="application/octet-stream" sparkle:edSignature="jhfQQxrPaedKtU6FbHp9ZFaflIRkW+17WbuQXRhNcQb1PHAAEf9KYgSOITZWDnU6WoZtT4VSSdSNZd9Gt1m4BA=="/>
         </item>
     </channel>
 </rss>
